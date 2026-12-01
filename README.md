@@ -1,6 +1,8 @@
-# Lab 09 - GPU Architectures & Babel STREAM
+# ParallelProgramming-ArminHota
 
-## Babel STREAM Benchmark (OpenMP vs. OpenCL)
+## Lab 09 - GPU Architectures & Babel STREAM
+
+### Babel STREAM Benchmark (OpenMP vs. OpenCL)
 
 I compiled and ran the OpenMP (CPU) and OpenCL benchmarks from the `week-09` folder on the lab PC (Debian 13, Intel Core i3-2120, 2 cores / 4 threads, Intel HD Graphics 2000, no dedicated GPU):
 
