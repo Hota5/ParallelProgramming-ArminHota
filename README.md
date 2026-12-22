@@ -1,1 +1,1 @@
-# ParallelProgramming-ArminHota
+# ParallelComputing
